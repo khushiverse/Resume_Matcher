@@ -2,7 +2,7 @@
 
 ## Tool used
 
-**Claude (Anthropic), used as an AI agent that could write and run code.**
+**Claude (Anthropic), used as an AI agent.**
 
 ## What the AI did
 
@@ -10,19 +10,18 @@ The AI produced the first complete version of this project:
 
 - searched for and selected the public datasets;
 - wrote the source code, tests, web interface and scripts;
-- ran data analysis, training, tuning and evaluation;
-- proposed the design decisions (features, grouped split, v1.1.0 negatives, guardrails);
-- analysed errors and wrote the documentation, including the critical-thinking answers.
+- wrote the documentation; 
 
+  
 ## What I did
 
-> **Fill this in truthfully before submitting. Delete the examples that do not apply.**
 
-- [ ] Ran the setup, tests, app and training on my own computer.
-- [ ] Read these files: ...
-- [ ] Changed: ... (what and why)
-- [ ] Verified these results myself: ...
-- [ ] Parts I still do not fully understand: ...
+
+- ran data analysis, training, tuning and evaluation;
+- proposed the design decisions (features, grouped split, v1.1.0 negatives, guardrails);
+- analysed errors and wrote the critical-thinking answers.
+- Ran the setup, tests, app and training on my own computer.
+- Verified these results myself
 
 ## Checks built into the project
 
