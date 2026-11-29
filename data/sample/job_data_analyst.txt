@@ -1,0 +1,18 @@
+Job Title: Data Analyst
+Location: Remote
+
+About the Role
+We are looking for a Data Analyst to turn business data into clear reports for our teams.
+
+Requirements
+- 2+ years of experience in data analysis
+- Bachelor's degree in Computer Science, Statistics or a related field
+- Strong SQL and Python (Pandas)
+- Dashboards in Tableau or Power BI
+- Advanced Excel
+- Statistics and A/B testing
+- Stakeholder management and clear communication
+
+Nice to Have
+- Experience with AWS
+- Knowledge of Airflow

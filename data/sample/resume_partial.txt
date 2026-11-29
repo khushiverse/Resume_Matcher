@@ -1,0 +1,16 @@
+Rahul Nair
+Bengaluru, India | rahul.nair@example.com
+
+PROFESSIONAL SUMMARY
+Junior MIS Executive with 1 year of experience in reporting.
+
+SKILLS
+Excel, SQL, PowerPoint, Data Analysis
+
+EXPERIENCE
+Junior MIS Executive | Example Logistics | Aug 2025 - Present
+- Prepared daily Excel reports for the operations team
+- Wrote SQL queries to extract shipment data
+
+EDUCATION
+B.Com | Example College | 2025

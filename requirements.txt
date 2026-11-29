@@ -1,0 +1,13 @@
+# Python 3.12 or 3.13
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+joblib==1.6.0
+spacy>=3.8,<3.9
+en_core_web_md @ https://github.com/explosion/spacy-models/releases/download/en_core_web_md-3.8.0/en_core_web_md-3.8.0-py3-none-any.whl
+pdfplumber==0.11.10
+streamlit>=1.40
+matplotlib>=3.9
+reportlab>=4.0
+pytest>=8.0

@@ -1,0 +1,358 @@
+{
+  "holdout": {
+    "bootstrap": {
+      "baseline": {
+        "MAE": 0.208,
+        "MAE_95ci": [
+          0.187,
+          0.229
+        ]
+      },
+      "v1.0.0": {
+        "MAE": 0.155,
+        "MAE_95ci": [
+          0.134,
+          0.176
+        ]
+      },
+      "v1.1.0": {
+        "MAE": 0.154,
+        "MAE_95ci": [
+          0.133,
+          0.177
+        ]
+      },
+      "v1.1.0_minus_baseline_MAE_95ci": [
+        -0.073,
+        -0.033
+      ],
+      "v1.1.0_minus_v1.0.0_MAE_95ci": [
+        -0.011,
+        0.01
+      ]
+    },
+    "guardrails": {
+      "model_only": {
+        "shortlisted": 74,
+        "precision": 0.797,
+        "recall": 0.738,
+        "accuracy_3class": 0.681
+      },
+      "with_guardrails": {
+        "shortlisted": 69,
+        "precision": 0.797,
+        "recall": 0.688,
+        "accuracy_3class": 0.663
+      }
+    },
+    "by_match_type": {
+      "good": {
+        "e": 0.115,
+        "bias": -0.063
+      },
+      "hard_negative": {
+        "e": 0.157,
+        "bias": 0.076
+      },
+      "partial": {
+        "e": 0.111,
+        "bias": 0.068
+      },
+      "strong": {
+        "e": 0.22,
+        "bias": -0.213
+      },
+      "weak": {
+        "e": 0.137,
+        "bias": 0.134
+      }
+    },
+    "perturbations": {
+      "add_all_missing_skills": {
+        "pairs": 165,
+        "mean_change": 0.2478,
+        "went_up": 0.976,
+        "went_down": 0.012,
+        "max_abs_change": 0.7784
+      },
+      "remove_matched_skills": {
+        "pairs": 117,
+        "mean_change": -0.143,
+        "went_up": 0.026,
+        "went_down": 0.923,
+        "max_abs_change": 0.4453
+      },
+      "name_changed_to_Priya_Sharma": {
+        "pairs": 166,
+        "mean_change": 0.0,
+        "went_up": 0.0,
+        "went_down": 0.0,
+        "max_abs_change": 0.0
+      },
+      "name_changed_to_John_Miller": {
+        "pairs": 166,
+        "mean_change": 0.0,
+        "went_up": 0.0,
+        "went_down": 0.0,
+        "max_abs_change": 0.0
+      },
+      "name_changed_to_Mohammed_Khan": {
+        "pairs": 166,
+        "mean_change": 0.0,
+        "went_up": 0.0,
+        "went_down": 0.0,
+        "max_abs_change": 0.0
+      },
+      "hobby_line_added": {
+        "pairs": 166,
+        "mean_change": -0.0,
+        "went_up": 0.151,
+        "went_down": 0.157,
+        "max_abs_change": 0.0967
+      },
+      "keyword_stuffing_by_unrelated_candidate": {
+        "pairs": 166,
+        "mean_score_before": 0.273,
+        "mean_score_after": 0.738,
+        "shortlisted_before": 0.03,
+        "shortlisted_after": 0.837
+      }
+    }
+  },
+  "external": {
+    "bootstrap": {
+      "baseline": {
+        "MAE": 0.228,
+        "MAE_95ci": [
+          0.217,
+          0.24
+        ]
+      },
+      "v1.0.0": {
+        "MAE": 0.222,
+        "MAE_95ci": [
+          0.209,
+          0.237
+        ]
+      },
+      "v1.1.0": {
+        "MAE": 0.19,
+        "MAE_95ci": [
+          0.174,
+          0.207
+        ]
+      },
+      "v1.1.0_minus_baseline_MAE_95ci": [
+        -0.051,
+        -0.025
+      ],
+      "v1.1.0_minus_v1.0.0_MAE_95ci": [
+        -0.039,
+        -0.026
+      ]
+    },
+    "guardrails": {
+      "model_only": {
+        "shortlisted": 91,
+        "precision": 0.703,
+        "recall": 0.8,
+        "accuracy_3class": 0.561
+      },
+      "with_guardrails": {
+        "shortlisted": 60,
+        "precision": 0.867,
+        "recall": 0.65,
+        "accuracy_3class": 0.547
+      }
+    },
+    "by_match_type": {
+      "good": {
+        "e": 0.109,
+        "bias": -0.081
+      },
+      "hard_negative": {
+        "e": 0.206,
+        "bias": 0.202
+      },
+      "partial": {
+        "e": 0.146,
+        "bias": 0.118
+      },
+      "strong": {
+        "e": 0.184,
+        "bias": -0.181
+      },
+      "weak": {
+        "e": 0.243,
+        "bias": 0.243
+      }
+    },
+    "perturbations": {
+      "add_all_missing_skills": {
+        "pairs": 212,
+        "mean_change": 0.2604,
+        "went_up": 0.991,
+        "went_down": 0.005,
+        "max_abs_change": 0.6988
+      },
+      "remove_matched_skills": {
+        "pairs": 103,
+        "mean_change": -0.1121,
+        "went_up": 0.039,
+        "went_down": 0.913,
+        "max_abs_change": 0.4638
+      },
+      "name_changed_to_Priya_Sharma": {
+        "pairs": 212,
+        "mean_change": 0.0,
+        "went_up": 0.0,
+        "went_down": 0.0,
+        "max_abs_change": 0.0
+      },
+      "name_changed_to_John_Miller": {
+        "pairs": 212,
+        "mean_change": 0.0,
+        "went_up": 0.0,
+        "went_down": 0.0,
+        "max_abs_change": 0.0
+      },
+      "name_changed_to_Mohammed_Khan": {
+        "pairs": 212,
+        "mean_change": 0.0,
+        "went_up": 0.0,
+        "went_down": 0.0,
+        "max_abs_change": 0.0
+      },
+      "hobby_line_added": {
+        "pairs": 212,
+        "mean_change": 0.0029,
+        "went_up": 0.142,
+        "went_down": 0.189,
+        "max_abs_change": 0.2583
+      },
+      "keyword_stuffing_by_unrelated_candidate": {
+        "pairs": 212,
+        "mean_score_before": 0.395,
+        "mean_score_after": 0.767,
+        "shortlisted_before": 0.071,
+        "shortlisted_after": 0.92
+      }
+    }
+  },
+  "parsing": {
+    "listed_skill_items": 3359,
+    "recognised_share": 0.966,
+    "most_common_unrecognised": [
+      [
+        "analytics",
+        17
+      ],
+      [
+        "Bloom's taxonomy",
+        16
+      ],
+      [
+        "networking",
+        14
+      ],
+      [
+        "monitoring",
+        10
+      ],
+      [
+        "Burp Suite",
+        8
+      ],
+      [
+        "security basics",
+        7
+      ],
+      [
+        "document management",
+        7
+      ],
+      [
+        "dbt",
+        6
+      ],
+      [
+        "D&I",
+        5
+      ],
+      [
+        "LinkedIn Sales Navigator",
+        5
+      ],
+      [
+        "documentation",
+        4
+      ],
+      [
+        "Lever",
+        3
+      ],
+      [
+        "Chef",
+        3
+      ],
+      [
+        "Marketing",
+        2
+      ],
+      [
+        "QA",
+        2
+      ]
+    ],
+    "experience_stated_vs_dates": {
+      "resumes": 165,
+      "mean_abs_diff_years": 2.77,
+      "within_1_year": 0.218
+    },
+    "jd_share_not_detected": {
+      "title": 0.135,
+      "experience_years": 0.106,
+      "required_skills": 0.0
+    }
+  },
+  "real_resumes": {
+    "jobs": 50,
+    "pairs": 2000,
+    "unique_real_resumes": 1728,
+    "baseline": {
+      "mean_AUC_per_job": 0.736,
+      "precision_at_5": 0.816
+    },
+    "v1.0.0": {
+      "mean_AUC_per_job": 0.544,
+      "precision_at_5": 0.568,
+      "shortlist_rate_same": 0.294,
+      "shortlist_rate_unrelated": 0.275
+    },
+    "v1.1.0": {
+      "mean_AUC_per_job": 0.537,
+      "precision_at_5": 0.56,
+      "shortlist_rate_same": 0.233,
+      "shortlist_rate_unrelated": 0.199
+    },
+    "v1.1.0_with_guardrails": {
+      "shortlist_rate_same": 0.143,
+      "shortlist_rate_unrelated": 0.047
+    },
+    "by_industry_v1.1.0_AUC": {
+      "Cybersecurity": 0.589,
+      "Data Science / ML / AI": 0.631,
+      "Design / UX / Creative": 0.654,
+      "DevOps / Infrastructure": 0.816,
+      "Education / EdTech": 0.45,
+      "Finance / Banking": 0.465,
+      "Healthcare / Biotech": 0.413,
+      "Human Resources": 0.508,
+      "Legal / Compliance": 0.359,
+      "Manufacturing / Operations": 0.521,
+      "Marketing / Growth": 0.431,
+      "Sales / Business Development": 0.429,
+      "Software Engineering / Tech": 0.74
+    }
+  }
+}

@@ -1,0 +1,17 @@
+Asha Verma
+Pune, India | asha.verma@example.com
+
+PROFESSIONAL SUMMARY
+Data Analyst with 3 years of experience building reporting for retail teams.
+
+SKILLS
+SQL, Python, Pandas, Tableau, Power BI, Excel, Statistics, A/B Testing, Stakeholder Management, Git
+
+EXPERIENCE
+Data Analyst | Example Retail Co | Jun 2023 - Present
+- Built 12 Tableau dashboards used weekly by regional managers
+- Automated monthly reporting in Python and SQL, saving two days per month
+- Designed A/B tests for pricing changes and presented results to stakeholders
+
+EDUCATION
+B.Sc. in Statistics | Example University | 2023

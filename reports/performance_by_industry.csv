@@ -1,0 +1,15 @@
+industry,pairs,MAE,Spearman,Accuracy_3class,Shortlist_F1
+DevOps / Infrastructure,31.0,0.119,0.847,0.71,0.857
+Cybersecurity,22.0,0.13,0.818,0.682,0.889
+Finance / Banking,23.0,0.14,0.792,0.87,0.952
+Human Resources,36.0,0.155,0.842,0.639,0.812
+Education / EdTech,28.0,0.156,0.75,0.571,0.727
+Sales / Business Development,22.0,0.162,0.718,0.682,0.778
+Design / UX / Creative,20.0,0.171,0.651,0.6,0.667
+Manufacturing / Operations,22.0,0.186,0.7,0.636,0.75
+Data Science / ML / AI,34.0,0.188,0.635,0.618,0.714
+Software Engineering / Tech,35.0,0.195,0.585,0.571,0.765
+Product Management,18.0,0.2,0.703,0.556,0.667
+Healthcare / Biotech,30.0,0.203,0.494,0.467,0.7
+Legal / Compliance,38.0,0.212,0.501,0.526,0.667
+Marketing / Growth,19.0,0.216,0.504,0.526,0.588

@@ -1,0 +1,326 @@
+{
+  "quality": {
+    "train_file": {
+      "rows_in": 815,
+      "missing_or_out_of_range": 0,
+      "too_short_resume": 0,
+      "too_short_jd": 0,
+      "duplicate_pairs": 0,
+      "rows_out": 815
+    },
+    "external_file": {
+      "rows_in": 212,
+      "missing_or_out_of_range": 0,
+      "too_short_resume": 0,
+      "too_short_jd": 0,
+      "duplicate_pairs": 0,
+      "rows_out": 212
+    }
+  },
+  "sizes": {
+    "development": 649,
+    "holdout_test": 166,
+    "external_test": 212,
+    "dev_job_groups": 204,
+    "test_job_groups": 51
+  },
+  "unique_jobs": {
+    "train": 255,
+    "external": 53
+  },
+  "unique_resumes": {
+    "train": 815,
+    "external": 212
+  },
+  "overlap_train_external": {
+    "jobs": 0,
+    "resumes": 0
+  },
+  "markdown_escape_jds": 283,
+  "placeholder_jds": 584,
+  "score_by_type": {
+    "weak": {
+      "count": 83,
+      "min": 0.051,
+      "mean": 0.133,
+      "max": 0.2
+    },
+    "hard_negative": {
+      "count": 111,
+      "min": 0.151,
+      "mean": 0.256,
+      "max": 0.348
+    },
+    "partial": {
+      "count": 129,
+      "min": 0.351,
+      "mean": 0.474,
+      "max": 0.599
+    },
+    "good": {
+      "count": 167,
+      "min": 0.601,
+      "mean": 0.703,
+      "max": 0.8
+    },
+    "strong": {
+      "count": 159,
+      "min": 0.801,
+      "mean": 0.871,
+      "max": 0.948
+    }
+  },
+  "skill_coverage_by_type": {
+    "weak": 0.0,
+    "hard_negative": 0.111,
+    "partial": 0.25,
+    "good": 0.286,
+    "strong": 0.333
+  },
+  "tfidf_cosine_by_type": {
+    "weak": 0.012,
+    "hard_negative": 0.021,
+    "partial": 0.054,
+    "good": 0.053,
+    "strong": 0.063
+  },
+  "resume_words_median": {
+    "train file": 242.0,
+    "external file": 106.0
+  },
+  "resume_words_by_source": {
+    "expansion": 81.0,
+    "original": 264.0
+  },
+  "jd_words": {
+    "count": 255.0,
+    "mean": 613.0,
+    "std": 259.0,
+    "min": 232.0,
+    "25%": 444.0,
+    "50%": 501.0,
+    "75%": 760.0,
+    "max": 1703.0
+  },
+  "feature_correlation": {
+    "seniority_abs_diff": -0.372,
+    "missing_skill_count": -0.244,
+    "required_years": -0.04,
+    "education_gap": -0.033,
+    "education_meets": -0.032,
+    "years_unknown": -0.013,
+    "jd_skill_count": -0.006,
+    "certification_overlap": 0.042,
+    "title_vector_cosine": 0.059,
+    "title_char_cosine": 0.068,
+    "seniority_diff": 0.127,
+    "field_overlap": 0.133,
+    "experience_gap": 0.14,
+    "vector_cosine": 0.166,
+    "experience_ratio": 0.212,
+    "preferred_coverage": 0.242,
+    "char_cosine": 0.343,
+    "matched_skill_count": 0.461,
+    "lsa_cosine": 0.465,
+    "skill_jaccard": 0.485,
+    "tfidf_cosine_required": 0.498,
+    "skill_coverage": 0.501,
+    "weighted_skill_coverage": 0.503,
+    "tfidf_cosine": 0.504
+  },
+  "experience_gap": {
+    "4+ short": {
+      "mean": 0.403,
+      "count": 92
+    },
+    "1-4 short": {
+      "mean": 0.504,
+      "count": 49
+    },
+    "about equal": {
+      "mean": 0.555,
+      "count": 147
+    },
+    "1-4 extra": {
+      "mean": 0.67,
+      "count": 197
+    },
+    "4+ extra": {
+      "mean": 0.475,
+      "count": 115
+    }
+  },
+  "industry": {
+    "Sales / Business Development": {
+      "pairs": 34,
+      "mean_score": 0.541,
+      "mean_jd_skills": 5.676,
+      "mean_coverage": 0.225
+    },
+    "Marketing / Growth": {
+      "pairs": 50,
+      "mean_score": 0.536,
+      "mean_jd_skills": 6.36,
+      "mean_coverage": 0.122
+    },
+    "Legal / Compliance": {
+      "pairs": 38,
+      "mean_score": 0.526,
+      "mean_jd_skills": 6.868,
+      "mean_coverage": 0.137
+    },
+    "Finance / Banking": {
+      "pairs": 53,
+      "mean_score": 0.544,
+      "mean_jd_skills": 8.83,
+      "mean_coverage": 0.254
+    },
+    "Software Engineering / Tech": {
+      "pairs": 40,
+      "mean_score": 0.519,
+      "mean_jd_skills": 10.05,
+      "mean_coverage": 0.225
+    },
+    "Product Management": {
+      "pairs": 53,
+      "mean_score": 0.532,
+      "mean_jd_skills": 10.094,
+      "mean_coverage": 0.151
+    },
+    "Healthcare / Biotech": {
+      "pairs": 46,
+      "mean_score": 0.56,
+      "mean_jd_skills": 11.543,
+      "mean_coverage": 0.262
+    },
+    "Human Resources": {
+      "pairs": 40,
+      "mean_score": 0.566,
+      "mean_jd_skills": 11.75,
+      "mean_coverage": 0.301
+    },
+    "Design / UX / Creative": {
+      "pairs": 56,
+      "mean_score": 0.539,
+      "mean_jd_skills": 13.536,
+      "mean_coverage": 0.357
+    },
+    "Manufacturing / Operations": {
+      "pairs": 50,
+      "mean_score": 0.524,
+      "mean_jd_skills": 13.78,
+      "mean_coverage": 0.307
+    },
+    "Data Science / ML / AI": {
+      "pairs": 42,
+      "mean_score": 0.578,
+      "mean_jd_skills": 13.881,
+      "mean_coverage": 0.169
+    },
+    "Cybersecurity": {
+      "pairs": 54,
+      "mean_score": 0.581,
+      "mean_jd_skills": 17.5,
+      "mean_coverage": 0.284
+    },
+    "Education / EdTech": {
+      "pairs": 48,
+      "mean_score": 0.558,
+      "mean_jd_skills": 17.521,
+      "mean_coverage": 0.194
+    },
+    "DevOps / Infrastructure": {
+      "pairs": 45,
+      "mean_score": 0.582,
+      "mean_jd_skills": 17.8,
+      "mean_coverage": 0.323
+    }
+  },
+  "top_required_skills": [
+    [
+      "Python",
+      68
+    ],
+    [
+      "AWS",
+      51
+    ],
+    [
+      "Agile",
+      49
+    ],
+    [
+      "Git",
+      47
+    ],
+    [
+      "SQL",
+      42
+    ],
+    [
+      "Azure",
+      40
+    ],
+    [
+      "CI/CD",
+      38
+    ],
+    [
+      "Data Analysis",
+      38
+    ],
+    [
+      "GCP",
+      35
+    ],
+    [
+      "Kubernetes",
+      32
+    ],
+    [
+      "Tableau",
+      32
+    ],
+    [
+      "Excel",
+      32
+    ],
+    [
+      "Docker",
+      30
+    ],
+    [
+      "Audit",
+      30
+    ],
+    [
+      "JavaScript",
+      26
+    ]
+  ],
+  "jd_field_missing": {
+    "title": 0.211,
+    "required_skills": 0.005,
+    "education_level": 0.578,
+    "experience_years": 0.074
+  },
+  "possible_label_noise": {
+    "good_or_strong_pairs": 326,
+    "with_zero_shared_skills": 35,
+    "by_industry": {
+      "Marketing / Growth": 13,
+      "Legal / Compliance": 7,
+      "Data Science / ML / AI": 4,
+      "Finance / Banking": 3,
+      "Sales / Business Development": 2
+    },
+    "examples_dev_row": [
+      496,
+      46,
+      644,
+      479,
+      239
+    ]
+  },
+  "hard_negative_above_partial_median_tfidf": 0.216
+}

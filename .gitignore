@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.venv/
+data/raw/real_resumes.csv
+.pytest_cache/
